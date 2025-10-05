@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v2
+    
+    - name: Lint
+      run: echo "TODO: Run ruff & black"
+      
+    - name: Type Check
+      run: echo "TODO: Run mypy"
+      
+    - name: Test
+      run: echo "TODO: Run pytest"
+      
+    - name: Export Requirements
+      run: echo "TODO: Run make export-reqs"

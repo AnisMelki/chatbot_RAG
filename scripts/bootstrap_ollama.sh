@@ -1,0 +1,1 @@
+# TODO: Write script to download and run Ollama with appropriate model
